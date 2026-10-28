@@ -1,5 +1,43 @@
 [
   {
+    "guid": "tag:soundcloud,2010:tracks/2426491659",
+    "title": "#188 - Street smart et smart smart",
+    "pubDate": "Tue, 27 Oct 2026 22:59:49 +0000",
+    "link": "https://soundcloud.com/lecosycorner/188-street-smart-et-smart",
+    "tracks": [
+      {
+        "artist": "Troye Sivan",
+        "title": "She's the Best",
+        "raw": "Troye Sivan - She's the Best"
+      },
+      {
+        "artist": "Tinashe",
+        "title": "Pillow Fight",
+        "raw": "Tinashe - Pillow Fight"
+      },
+      {
+        "artist": "Haku",
+        "title": "Kirameki",
+        "raw": "Haku - Kirameki"
+      },
+      {
+        "artist": "Marina Herlop",
+        "title": "Bliss",
+        "raw": "Marina Herlop - Bliss"
+      },
+      {
+        "artist": "Animal Collective",
+        "title": "Derek",
+        "raw": "Animal Collective - Derek"
+      },
+      {
+        "artist": "ALB",
+        "title": "Girls & Thanks (Cosy Corner 188 Special Thanks)",
+        "raw": "ALB - Girls & Thanks (Cosy Corner 188 Special Thanks)"
+      }
+    ]
+  },
+  {
     "guid": "tag:soundcloud,2010:tracks/2414346273",
     "title": "#187 - Cyber Village",
     "pubDate": "Tue, 06 Oct 2026 21:59:26 +0000",
