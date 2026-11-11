@@ -1,5 +1,43 @@
 [
   {
+    "guid": "tag:soundcloud,2010:tracks/2435976357",
+    "title": "#189 - Moi 2 même",
+    "pubDate": "Wed, 11 Nov 2026 07:46:47 +0000",
+    "link": "https://soundcloud.com/lecosycorner/198-moi-2-meme",
+    "tracks": [
+      {
+        "artist": "The Avalanches",
+        "title": "All the Time in the World",
+        "raw": "The Avalanches - All the Time in the World"
+      },
+      {
+        "artist": "The Notwist",
+        "title": "Consequence (Live in Vancouver, 2004)",
+        "raw": "The Notwist - Consequence (Live in Vancouver, 2004)"
+      },
+      {
+        "artist": "Wugazi",
+        "title": "Sleep Rules Everything Around Me",
+        "raw": "Wugazi - Sleep Rules Everything Around Me"
+      },
+      {
+        "artist": "Caisheng Bo",
+        "title": "The Lion's Return (OST Phantom Blade 0)",
+        "raw": "Caisheng Bo - The Lion's Return (OST Phantom Blade 0)"
+      },
+      {
+        "artist": "Yawning Portal",
+        "title": "Video",
+        "raw": "Yawning Portal - Video"
+      },
+      {
+        "artist": "ALB",
+        "title": "Kid's Thanks (Cosy Corner 189 Special Thanks)",
+        "raw": "ALB - Kid's Thanks (Cosy Corner 189 Special Thanks)"
+      }
+    ]
+  },
+  {
     "guid": "tag:soundcloud,2010:tracks/2426491659",
     "title": "#188 - Street smart et smart smart",
     "pubDate": "Tue, 27 Oct 2026 22:59:49 +0000",
