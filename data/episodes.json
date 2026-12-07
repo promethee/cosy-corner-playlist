@@ -1,5 +1,43 @@
 [
   {
+    "guid": "tag:soundcloud,2010:tracks/2451145143",
+    "title": "Cosy Corner 190",
+    "pubDate": "Mon, 07 Dec 2026 04:00:29 +0000",
+    "link": "https://soundcloud.com/lecosycorner/cosy-corner-190",
+    "tracks": [
+      {
+        "artist": "Cowboy Hunters",
+        "title": "Punched in the Head",
+        "raw": "Cowboy Hunters - Punched in the Head"
+      },
+      {
+        "artist": "Pharoahe Monch",
+        "title": "Simon Says",
+        "raw": "Pharoahe Monch - Simon Says"
+      },
+      {
+        "artist": "Shmani",
+        "title": "WHINY BOY",
+        "raw": "Shmani - WHINY BOY"
+      },
+      {
+        "artist": "Mexican Institute of Sound",
+        "title": "Sinfonia Agridulce",
+        "raw": "Mexican Institute of Sound - Sinfonia Agridulce"
+      },
+      {
+        "artist": "Super Mama Djombo",
+        "title": "Julia",
+        "raw": "Super Mama Djombo - Julia"
+      },
+      {
+        "artist": "ALB",
+        "title": "Happy Thanks (Cosy Corner 190 Special Thanks)",
+        "raw": "ALB - Happy Thanks (Cosy Corner 190 Special Thanks)"
+      }
+    ]
+  },
+  {
     "guid": "tag:soundcloud,2010:tracks/2435976357",
     "title": "#189 - Moi 2 même",
     "pubDate": "Wed, 11 Nov 2026 07:46:47 +0000",
